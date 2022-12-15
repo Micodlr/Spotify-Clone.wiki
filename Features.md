@@ -21,6 +21,7 @@
 ## Playlist Feature - CRUD (User must be logged in)
 * Users can create a playlist
 * Users can add songs to playlist
+* Users can see their playlists
 * Users can edit their playlist
 * Users can delete their playlist
 
